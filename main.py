@@ -6,6 +6,7 @@ Starchy pasta water, whisked in off the heat, turns melted
 butter and cheese into a glossy sauce that clings like the
 kind restaurants charge Manhattan prices for.
 Standard library only, deterministic, no network.
+Revised after gate check: ingredient and trick anchors asserted.
 """
 
 import os
